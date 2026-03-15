@@ -17,6 +17,14 @@ file = "config/custom-hud/profile3.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "config/sodium-options.json"
+hash = "3b01094400618f74596b9a3d0a5b60082e67bbb75174b592cd1393905584a8a7"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def"
+
+[[files]]
 file = "mods/animatica.pw.toml"
 hash = "5d1fcadeea60449d65c20b79f7cc2a9726abef049a2e732659fd9e7f333ad99a"
 metafile = true

@@ -27,6 +27,7 @@
 - ImmediatelyFast
 - Indium
 - Iris
+- I Know What I'm Doing
 - Jade
 - Krypton
 - LazyDFU

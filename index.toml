@@ -117,6 +117,11 @@ hash = "8ff217cd54b7ad2e61d00d6f3b1ae026b95b245be4a50c494cfd6f9f8a384e9c"
 metafile = true
 
 [[files]]
+file = "mods/i-know-what-im-doing.pw.toml"
+hash = "8a72f29f7cc872842b2e5aa69ba4bd8f04ecdb2970b134df624c2e35e7626704"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "bdc937c2e64183c9893325e23188192c1197bb57eba15949161e56df0a9ae124"
 metafile = true

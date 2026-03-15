@@ -1,0 +1,13 @@
+name = "BuildSkill CUI"
+filename = "buildskillcui-2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FweUdgDl/versions/9zeQFend/buildskillcui-2.0.jar"
+hash-format = "sha512"
+hash = "c1b664b11a00f4fa632d9e7ad367e77718be35d5e62fe65c1a59de76028b0a0dd074df521b83e2fc392a01a02099c4cc05a10fa60d0c2b6600412ea7e7a2bcea"
+
+[update]
+[update.modrinth]
+mod-id = "FweUdgDl"
+version = "9zeQFend"

@@ -1,0 +1,13 @@
+name = "SeichiModpack"
+author = "Helium745"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b9950e0a57c15456b63eac0deeacf97020cb125f60c30c09b26f94b966befa08"
+
+[versions]
+fabric = "0.16.14"
+minecraft = "1.18.2"

@@ -1,0 +1,13 @@
+name = "AutoSwitch"
+filename = "autoswitch-4.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/uSdcnlts/versions/4.0.3/autoswitch-4.0.3.jar"
+hash-format = "sha512"
+hash = "bb85ab705fd8924c9ecb63d030c7838e1821fc9d521d2718fcecc79de1aa9cc5b7aef835ad76f0db840e4e6b9fca06d547e9823a390e4920335fde546bac95e2"
+
+[update]
+[update.modrinth]
+mod-id = "uSdcnlts"
+version = "uv9b9Vsu"

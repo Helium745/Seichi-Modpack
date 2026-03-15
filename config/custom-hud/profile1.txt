@@ -1,0 +1,13 @@
+&9CustomHUD v1.2.3&r
+&6FPS:&r {fps} &7(Max: {max_fps} fps)&r {{vsync, "(vsync)", ""}}
+&6XYZ:&r {bx} / {by} / {bz} ({dimension})
+&6Facing:&r {facing} ({yaw}, {pitch})
+&6Entities:&r {entities_rendered} / {entities_loaded}
+&6Speed:&r {velocity_xyz} m/s
+Looking {{tbx, "at {tbx} {tby} {tbz}", "into the abyss"}}
+
+&6Ping:&r {ping}
+&6Time:&r {real_time:yyyy/MM/dd HH:mm:ss}
+
+&6Mem:&r {memory_used_percentage}% ({memory_used} / {total_memory}MiB)
+{{tps, "{tps} tps ({ms_ticks} ms ticks)", ""}}

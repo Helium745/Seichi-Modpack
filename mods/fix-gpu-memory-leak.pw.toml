@@ -1,0 +1,13 @@
+name = "fix GPU memory leak[Forge/Fabric]"
+filename = "gpumemleakfix-fabric-1.18.2-1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0006f315dbacaf460b2685409a7d3ff50601d97c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4616493
+project-id = 882495

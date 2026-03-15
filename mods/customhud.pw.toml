@@ -1,0 +1,13 @@
+name = "CustomHud"
+filename = "custom_hud-1.2.3+1.18.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6jis0UTI/versions/v1.2.3%2B1.18/custom_hud-1.2.3%2B1.18.jar"
+hash-format = "sha512"
+hash = "277d30920cb43e778672b4ee3015abd1fa235a86663c24bad591d1d1180d2a512672b5ec95f510a987155cb7e94391a2889b900ac6c890292c5796fabf26973d"
+
+[update]
+[update.modrinth]
+mod-id = "6jis0UTI"
+version = "k67b6H7M"

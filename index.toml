@@ -1,0 +1,231 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/custom-hud/config.json"
+hash = "d3edcc8cc6e1a965fd20ee116dcfffdb4f940abf89fa11584c05817bb2d1fc2f"
+
+[[files]]
+file = "config/custom-hud/profile1.txt"
+hash = "187a9a6d75d2272515e06e796253920f81f3b8d416c9bd1c5f794d69efece554"
+
+[[files]]
+file = "config/custom-hud/profile2.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/custom-hud/profile3.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "mods/animatica.pw.toml"
+hash = "5d1fcadeea60449d65c20b79f7cc2a9726abef049a2e732659fd9e7f333ad99a"
+metafile = true
+
+[[files]]
+file = "mods/antighost.pw.toml"
+hash = "4312f252c472b5befd7fd21fa014c2a52f773f1bb0607cff57f534ae1b2d1465"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "0a87c2d4a488b9210aa0026d8db5ea488278f6492651b8dd691ffc70fdd4d9c6"
+metafile = true
+
+[[files]]
+file = "mods/autoswitch.pw.toml"
+hash = "1b428a61acc965a47400bf0321a9d829e0ca24a826f9472e9222271ea146267e"
+metafile = true
+
+[[files]]
+file = "mods/buildskillcui.pw.toml"
+hash = "25700d3fa9cc97a3acad257a61ba0bd7fe8b2424559d85fc34f8aeed0cb9e264"
+metafile = true
+
+[[files]]
+file = "mods/cem.pw.toml"
+hash = "9dff3a7a38420efbc6680d3073e3d79e417d48e51b172979b39941c00d23d027"
+metafile = true
+
+[[files]]
+file = "mods/chatpatches.pw.toml"
+hash = "a7125236247a8a7bb730062792b54f2eead46d6c59473ce11f355300b37bbae9"
+metafile = true
+
+[[files]]
+file = "mods/cit-resewn.pw.toml"
+hash = "f6ebc2055e809ba8ebf2f4c2ce0127effb2bbc6ff684909d352aed66e1f4eea0"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "379c3cfb0a775914a1a66917f710cbfa3baa3e62cade49b5ce9bef55d158a4a6"
+metafile = true
+
+[[files]]
+file = "mods/connectivity.pw.toml"
+hash = "007052f17f22703b793732e148a2b11e40cee0dffd1c0c50731a9c9a4100c827"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "8e057387e3d5de45d3c75668cb1508fd4e15b92c376da9bdfe7330f808c4c742"
+metafile = true
+
+[[files]]
+file = "mods/customhud.pw.toml"
+hash = "6c1b811ab1c95af8cc01141802e322186ff4eabbf36fb9007bc87e3be3f89fea"
+metafile = true
+
+[[files]]
+file = "mods/debugify.pw.toml"
+hash = "6762e382538a59a298b9c5041638d9d70b06f854af2fb3500cf703669f487b66"
+metafile = true
+
+[[files]]
+file = "mods/ebe.pw.toml"
+hash = "0eb80e5eab074d997b644663fe4aa11516fc274722d188b843308da8f6474701"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "ec6d0bc25af0056fc407f8378a514d3c037561333b51699569e857d71bb24855"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "97678d166374bc3ea29bd2797683149c6775a67fbab164e78ed89a3326e5b61f"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "6b8bdb0032798b056e4850fc662382a58fcec305006db995596306f70fc5f145"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "408151861cc1b1a4c4e9c8a3550662a2fc36d0ea96ee07b7e96c5d2a6afacf6f"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "07f15bd07ec3c70f2196cb30c0cdcba681eb7afdc6489d0530826593d0dafb87"
+metafile = true
+
+[[files]]
+file = "mods/fix-gpu-memory-leak.pw.toml"
+hash = "8ff217cd54b7ad2e61d00d6f3b1ae026b95b245be4a50c494cfd6f9f8a384e9c"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "bdc937c2e64183c9893325e23188192c1197bb57eba15949161e56df0a9ae124"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "d67eafbe55c4a3271cdc5d37b0c6dfe37f405accdd2b2a81691ee337116a829f"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "c190ec4b8386df056c909697113227e4a75923121405829b94b734f233c12243"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "88aa3ee84c4bbc34cfc50bc3a7a0bdb1a752459c78acb01c93352efd6dee6660"
+metafile = true
+
+[[files]]
+file = "mods/krypton.pw.toml"
+hash = "d609573e65a0c0417060648951d396133b295f172fa8f21ce6566d66d27e8320"
+metafile = true
+
+[[files]]
+file = "mods/lazydfu.pw.toml"
+hash = "da1b3ee71d9ed1f17da4c85ca3da39af3e49fcc5bb032689613c4e00fc587a40"
+metafile = true
+
+[[files]]
+file = "mods/litematica.pw.toml"
+hash = "420d672b98615c6e76b08796c38835a9d23527324f71e9d27e72bb2bfe29fb86"
+metafile = true
+
+[[files]]
+file = "mods/malilib.pw.toml"
+hash = "b974082e807143052e0df98ad18dacc3c173d034e3a1c66c63e3d750246ef2f1"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "5cf337b85313248799711185282d734c1e525dab914e2ba6edb2d4ea020b906e"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "df60e11c24d37f579ce2f3925a91c4c94d191099495d9f5bdc3c8fce0ac93a5a"
+metafile = true
+
+[[files]]
+file = "mods/realms-button-remover.pw.toml"
+hash = "bbfe4c579d6adf0d6c4f87c063bcfa186c217b131953e528c4382bf62c60fda4"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "46205f112b6af894a1d88e9e2fc33c360019c6d6513ac659aa78866ea8ec348a"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "c6e4a9c612e7dd473f07132f041c14ce0ef5c7800308f11f703a48fb9c15664b"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "0c83c344046d0b96fd7dcd9e5c98c44caa3d307126d502f202dba50855304fb9"
+metafile = true
+
+[[files]]
+file = "mods/starlight.pw.toml"
+hash = "2ddb145275ccfb4425411eb127a84e6c4de03b279e1db8fc79b006755aa65bce"
+metafile = true
+
+[[files]]
+file = "mods/worldeditcui-fabric.pw.toml"
+hash = "d662f0e5aae916336830c1dfd1087b664e45676cafc02f7f2d892abf692ebf30"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "e0b6740cd58eb86fcefe8c4d98686431b874386fc77fca8f04f2f6abb0caca5a"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "279d6561963358fa12ecbd2de1ef6f24a183160e13e9320dd51cd1ec2e1be432"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "ccabd286ead5ff76caf53ae1dd01571fa43809549e6bd675a01cf792ba146fce"
+
+[[files]]
+file = "resourcepacks/TakasaWakaru_10_Monochrome.zip"
+hash = "27d886a878c5418a24fc6db5cfb84864f4ee048bc4df445272ea11adfad6402d"
+
+[[files]]
+file = "resourcepacks/TakasaWakaru_10_Rainbow.zip"
+hash = "b1f9c3f91c97d766ecbef2921dc1b4572198ebc6d89bd02f3b1a7fae8653bff5"
+
+[[files]]
+file = "resourcepacks/TakasaWakaru_11_Monochrome.zip"
+hash = "6f8d5babde67dfd5c94be123db6061f53d8146eb4c8fcb8f15eb217f0ad6e58d"
+
+[[files]]
+file = "resourcepacks/TakasaWakaru_11_Rainbow.zip"
+hash = "bd4d5eab663166729f148624c00bc84d4e74bc3346461aa2ac846f913eb300e2"
+
+[[files]]
+file = "servers.dat"
+hash = "212e688c01f3fa8b7282ac693013f21a93806c363c9906448b00f0835e792d80"
